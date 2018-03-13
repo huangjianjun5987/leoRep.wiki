@@ -1,5 +1,5 @@
 ### 后台工作流管理模块
-- [newdeploy](/sc/bpm/newdeploy) ```发布流程```-----------黄建军
+- [[deploy](https://github.com/huangjianjun5987/leoRep.wiki.git)](/sc/bpm/newdeploy) ```发布流程```-----------黄建军
 - [findDeployAndProcessDefList](/sc/bpm/findDeployAndProcessDefList) ```查看流程部署信息```-----------黄建军
 - [delDeployment](/sc/bpm/delDeployment) ```删除流程部署信息```-----------黄建军
 - [viewImage](/sc/bpm/viewImage) ```查看流程图```-----------黄建军
