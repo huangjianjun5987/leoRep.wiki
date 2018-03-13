@@ -1,0 +1,11 @@
+### 后台工作流管理模块
+- [newdeploy](/sc/bpm/newdeploy) ```发布流程```-----------黄建军
+- [findDeployAndProcessDefList](/sc/bpm/findDeployAndProcessDefList) ```查看流程部署信息```-----------黄建军
+- [delDeployment](/sc/bpm/delDeployment) ```删除流程部署信息```-----------黄建军
+- [viewImage](/sc/bpm/viewImage) ```查看流程图```-----------黄建军
+- [processImage](/sc/bpm/processImage) ```查看高亮流程图```-----------唐奇
+- [queryCommentHis](/sc/bpm/queryCommentHis) ```查看审批记录```-----------唐奇
+- [processImageByBusi](/sc/bpm/processImageByBusi) ```查看高亮流程图(业务中)```-----------唐奇
+- [queryCommentHisByBusi](/sc/bpm/queryCommentHisByBusi) ```查看审批记录(业务中)```-----------唐奇
+- [queryProcessMsgList](/sc/bpm/queryProcessMsgList) ```查看代办```-----------唐奇
+- [audit](/sc/bpm/audit) ```审批任务```-----------黄建军
