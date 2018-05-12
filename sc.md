@@ -5,6 +5,8 @@
 
 spring boot 实战（干货）:https://blog.csdn.net/qq_27384769/article/details/79439844
 
+分布式事务服务 DTS:https://blog.csdn.net/qq_27384769/article/details/79303744
+
 ### 1.配置主从服务器
 在properties配置文件中配置，如下：
 >从服务器
